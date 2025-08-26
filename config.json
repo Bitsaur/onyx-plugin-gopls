@@ -1,0 +1,24 @@
+{
+  "id": "Gopls",
+  "name": "Gopls",
+  "publisher": "Bitsaur",
+  "description": "Add LSP for Go language using Gopls",
+  "author": "Bitsaur",
+  "version": "1.0.0",
+  "type": "python",
+  "activate_on": [ "OnLanguage@go" ],
+  "event_subscriptions": [ "SettingChanged" ],
+  "definitions":
+  {
+    "settings":
+    [
+      {
+        "id": "Process",
+        "name": "Gopls Process Path",
+        "type": "String",
+        "default": "gopls",
+        "description": "Defines the path to gopls process"
+      }
+    ]
+  }
+}
